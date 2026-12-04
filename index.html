@@ -27,6 +27,71 @@
     @media(max-width:900px){.nav{gap:16px}.header-contact{display:none}.intro-grid{gap:40px}.mood-grid{grid-template-columns:repeat(2,1fr)}.steps-grid{grid-template-columns:repeat(2,1fr);row-gap:40px}.footer-grid{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:650px){.container{width:min(100% - 32px,1180px)}.section{padding:70px 0}.header-inner{min-height:72px}.logo{font-size:26px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:72px;left:0;right:0;padding:25px 24px;background:var(--dark);flex-direction:column;align-items:flex-start;gap:20px}.nav.open{display:flex}.hero{min-height:700px;height:90vh}.hero h1{font-size:49px}.hero-text{font-size:14px}.hero-note{display:none}.intro-grid,.inspiration-grid{grid-template-columns:1fr}.intro-image{height:390px;order:-1}.destination-grid,.reviews-grid,.articles-grid,.benefits-grid{grid-template-columns:1fr}.destination-card{height:350px}.mood-grid{grid-template-columns:1fr 1fr;gap:10px}.mood-card{padding:20px 16px}.mood-card h3{font-size:19px}.steps-grid{grid-template-columns:1fr}.inspiration-main{min-height:360px}.inspiration-side{padding:28px}.footer-grid{grid-template-columns:1fr 1fr;gap:30px 20px}.footer-bottom{flex-direction:column}.modal-content{padding:32px 22px}}
     @media(max-width:380px){.mood-grid,.footer-grid{grid-template-columns:1fr}}
+
+    /* Каталог, анкета и результаты подбора */
+    .catalog-section{background:#f7f5ef}
+    .catalog-toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 28px}
+    .catalog-toolbar select,.catalog-toolbar input{min-height:44px;padding:10px 13px;border:1px solid var(--line);background:#fff;color:var(--text);border-radius:3px;min-width:170px}
+    .catalog-count{margin-left:auto;color:var(--muted);font-size:13px}
+    .tour-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+    .tour-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+    .tour-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+    .tour-card img{height:220px}
+    .tour-card-body{padding:21px;display:flex;flex-direction:column;flex:1}
+    .tour-tag{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--sage);font-weight:700}
+    .tour-card h3{font:500 24px var(--serif);color:var(--green);margin:7px 0}
+    .tour-card p{font-size:13px;color:var(--muted);margin-bottom:15px}
+    .tour-meta{display:flex;flex-wrap:wrap;gap:8px 14px;color:var(--muted);font-size:11px;margin:0 0 16px}
+    .tour-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto}
+    .tour-price{font-weight:700;color:var(--dark);font-size:15px}
+    .tour-card .btn{padding:11px 14px;font-size:10px}
+    .catalog-empty{grid-column:1/-1;text-align:center;padding:45px 20px;background:#eeece4;border-radius:12px;color:var(--muted)}
+    .questionnaire{background:#eeece4}
+    .questionnaire-shell{display:grid;grid-template-columns:.75fr 1.25fr;gap:55px;align-items:start}
+    .questionnaire-aside{position:sticky;top:30px}
+    .questionnaire-aside h2{font:500 38px/1.15 var(--serif);color:var(--green);margin-bottom:16px}
+    .questionnaire-aside p{font-size:14px;color:var(--muted)}
+    .role-note{margin-top:24px;padding:17px 19px;background:#fff;border-left:3px solid var(--sage);font-size:12px;color:var(--muted)}
+    .questionnaire-form{background:#fff;padding:34px;border-radius:12px;box-shadow:var(--shadow)}
+    .question-progress{height:5px;background:#e8e7df;border-radius:10px;overflow:hidden;margin:12px 0 24px}
+    .question-progress span{display:block;height:100%;width:0;background:var(--green);transition:width .25s}
+    .question-top{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}
+    .question-block{padding:0 0 23px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+    .question-block:last-of-type{border:0}
+    .question-block h3{font:500 22px var(--serif);color:var(--green);margin-bottom:13px}
+    .question-block .hint{font-size:12px;color:var(--muted);margin:-5px 0 12px}
+    .answer-options{display:flex;flex-wrap:wrap;gap:9px}
+    .answer-option{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);padding:10px 13px;border-radius:4px;font-size:13px;cursor:pointer;background:#fff}
+    .answer-option:has(input:checked){border-color:var(--green);background:#eef1eb;color:var(--green)}
+    .answer-option input{accent-color:var(--green)}
+    .question-block input[type=text],.question-block input[type=number],.question-block input[type=date],.question-block select,.question-block textarea{width:100%;padding:13px;border:1px solid var(--line);background:#fff;border-radius:3px}
+    .question-block input[type=range]{width:100%;accent-color:var(--green)}
+    .range-value{font-weight:700;color:var(--green);margin-top:5px}
+    .question-actions{display:flex;justify-content:space-between;gap:12px;align-items:center}
+    .question-actions .btn{min-width:170px}
+    .match-results{display:none;margin-top:30px;padding:28px;background:#fff;border-radius:12px}
+    .match-results.visible{display:block}
+    .match-results h3{font:500 29px var(--serif);color:var(--green);margin-bottom:8px}
+    .match-results p{font-size:13px;color:var(--muted);margin-bottom:18px}
+    .match-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .match-item{padding:15px;border:1px solid var(--line);border-radius:8px}
+    .match-item strong{display:block;font:500 19px var(--serif);color:var(--green)}
+    .match-item span{font-size:12px;color:var(--muted)}
+    .detail-modal{display:none;position:fixed;z-index:120;inset:0;background:rgba(15,25,19,.76);padding:20px;align-items:center;justify-content:center}
+    .detail-modal.active{display:flex}
+    .detail-panel{position:relative;background:var(--cream);width:min(720px,100%);max-height:90vh;overflow:auto;border-radius:10px}
+    .detail-panel img{height:300px}
+    .detail-copy{padding:28px}
+    .detail-copy h2{font:500 34px var(--serif);color:var(--green);margin:6px 0 12px}
+    .detail-copy p{color:var(--muted);font-size:14px;margin-bottom:12px}
+    .detail-close{position:absolute;right:14px;top:12px;z-index:2;border:0;border-radius:50%;width:38px;height:38px;background:#fff;font-size:25px;cursor:pointer}
+    .manager-request{margin-top:18px;padding:20px;background:#eeece4;border-radius:8px}
+    .manager-request label{display:block;font-size:12px;color:var(--green);margin:10px 0 5px}
+    .manager-request input,.manager-request textarea{width:100%;padding:11px;border:1px solid var(--line);background:#fff}
+    .manager-request textarea{min-height:75px}
+    @media(max-width:850px){.questionnaire-shell{grid-template-columns:1fr;gap:25px}.questionnaire-aside{position:static}.tour-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.tour-grid,.match-list{grid-template-columns:1fr}.questionnaire-form{padding:23px 18px}.catalog-count{width:100%;margin-left:0}.catalog-toolbar select,.catalog-toolbar input{flex:1;min-width:130px}.tour-card img{height:205px}.detail-panel img{height:220px}.detail-copy{padding:22px}}
+
   </style>
 </head>
 <body>
@@ -35,7 +100,7 @@
       <a href="#home" class="logo">WANDER<span>TRAVEL YOUR WAY</span></a>
       <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
       <nav class="nav" id="mainNav">
-        <a href="#about">О сервисе</a><a href="#destinations">Направления</a><a href="#how">Как это работает</a><a href="#inspiration">Вдохновение</a><a href="#contacts">Контакты</a>
+        <a href="#about">О сервисе</a><a href="#tourCatalog">Каталог</a><a href="#travelQuestionnaire">Подбор</a><a href="#destinations">Направления</a><a href="#how">Как это работает</a><a href="#inspiration">Вдохновение</a><a href="#contacts">Контакты</a>
       </nav>
       <a href="#request" class="header-contact open-form">Подобрать путешествие ↗</a>
     </div>
@@ -66,6 +131,35 @@
       <div class="benefit"><div class="benefit-number">02</div><h3>Экономия времени</h3><p>Берём на себя поиск и сравнение вариантов, избавляя вас от долгих поисков.</p></div>
       <div class="benefit"><div class="benefit-number">03</div><h3>Продуманные решения</h3><p>Помогаем подобрать направление, размещение и формат поездки в рамках бюджета.</p></div>
     </div></div></section>
+
+    <section class="section catalog-section" id="tourCatalog">
+      <div class="container">
+        <div class="section-heading"><div class="section-label">09 / Коллекция WANDER</div><h2 class="section-title">Путешествия, которые хочется выбрать</h2><p class="section-description">Изучите подготовленные предложения и отфильтруйте их по формату отдыха и бюджету.</p></div>
+        <div class="catalog-toolbar">
+          <select id="filterRegion" aria-label="Фильтр по региону"><option value="">Все направления</option><option value="Европа">Европа</option><option value="Азия">Азия</option><option value="Африка">Африка</option><option value="Ближний Восток">Ближний Восток</option><option value="Америка">Америка</option></select>
+          <select id="filterType" aria-label="Фильтр по типу отдыха"><option value="">Любой формат</option><option value="Море">Море</option><option value="Культура">Культура</option><option value="Приключения">Приключения</option><option value="Природа">Природа</option><option value="Гастрономия">Гастрономия</option></select>
+          <select id="filterBudget" aria-label="Фильтр по бюджету"><option value="">Любой бюджет</option><option value="150000">До 150 000 ₽</option><option value="250000">До 250 000 ₽</option><option value="400000">До 400 000 ₽</option></select>
+          <input id="filterSearch" type="search" placeholder="Найти направление..." aria-label="Поиск по турам">
+          <span class="catalog-count" id="catalogCount">24 предложения</span>
+        </div>
+        <div class="tour-grid" id="tourGrid" aria-live="polite"></div>
+      </div>
+    </section>
+    <section class="section questionnaire" id="travelQuestionnaire">
+      <div class="container questionnaire-shell">
+        <aside class="questionnaire-aside"><div class="section-label">10 / Персональный подбор</div><h2>Расскажите, каким должно быть ваше путешествие</h2><p>Ответьте на вопросы — алгоритм сравнит ваши предпочтения с каталогом и покажет наиболее подходящие предложения.</p><div class="role-note"><strong>Роль пользователя: путешественник.</strong><br>Вы выбираете параметры отдыха, получаете рекомендации или отправляете демонстрационную заявку менеджеру.</div></aside>
+        <div>
+          <form class="questionnaire-form" id="travelQuestionnaireForm">
+            <div class="question-top"><span>Анкета путешественника</span><span id="questionCounter">Вопрос 1 из 16</span></div><div class="question-progress"><span id="questionProgress"></span></div>
+            <div id="questionContainer"></div>
+            <div class="question-actions"><button type="button" class="btn btn-outline" id="prevQuestion" disabled>Назад</button><button type="button" class="btn" id="nextQuestion">Далее ↗</button></div>
+          </form>
+          <div class="match-results" id="matchResults" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+    <div class="detail-modal" id="tourDetailModal" role="dialog" aria-modal="true" aria-label="Подробности тура"><div class="detail-panel"><button class="detail-close" id="detailClose" aria-label="Закрыть">&times;</button><div id="detailContent"></div></div></div>
+
     <section class="section reviews" id="reviews"><div class="container"><div class="section-heading"><div class="section-label">07 / Впечатления путешественников</div><h2 class="section-title">Истории, которые вдохновляют</h2></div><div class="reviews-grid">
       <article class="review-card"><div class="review-stars">★★★★★</div><blockquote>«Впервые не пришлось самостоятельно изучать сотни вариантов. Получили именно тот отдых, о котором мечтали».</blockquote><div class="review-author">Анна · Путешествие в Италию</div></article>
       <article class="review-card"><div class="review-stars">★★★★★</div><blockquote>«Очень понравилось, что учли все наши пожелания. Поездка получилась лёгкой, красивой и запоминающейся».</blockquote><div class="review-author">Мария и Алексей · Отдых у моря</div></article>
@@ -109,6 +203,126 @@
     const travelForm=document.getElementById("travelForm");
     const formMessage=document.getElementById("formMessage");
     travelForm.addEventListener("submit",event=>{event.preventDefault();if(!travelForm.checkValidity()){travelForm.reportValidity();return;}formMessage.style.display="block";travelForm.querySelector("button[type='submit']").textContent="Заявка заполнена ✓";});
+
+    // Демонстрационный набор данных каталога: 24 тура
+    const tours = [
+      {id:1,title:"Тоскана: вкус Италии",country:"Италия",region:"Европа",type:"Гастрономия",price:185000,duration:7,season:"Весна, Лето, Осень",style:"Комфорт",company:"Пара, Один",desc:"Виноградники, семейные траттории, средневековые города и неспешные прогулки.",img:"https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=85"},
+      {id:2,title:"Амальфитанское побережье",country:"Италия",region:"Европа",type:"Море",price:245000,duration:8,season:"Лето",style:"Комфорт",company:"Пара, Семья",desc:"Пастельные города на скалах, морские прогулки и пляжи юга Италии.",img:"https://images.unsplash.com/photo-1533587851505-d119e13fa0d7?auto=format&fit=crop&w=900&q=85"},
+      {id:3,title:"Париж и замки Луары",country:"Франция",region:"Европа",type:"Культура",price:210000,duration:7,season:"Весна, Лето, Осень",style:"Комфорт",company:"Пара, Один",desc:"Архитектура Парижа, французская кухня и романтика старинных замков.",img:"https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=85"},
+      {id:4,title:"Греческие острова",country:"Греция",region:"Европа",type:"Море",price:165000,duration:8,season:"Лето",style:"Спокойный",company:"Пара, Семья",desc:"Белые домики, лазурные бухты и вечера у моря.",img:"https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=85"},
+      {id:5,title:"Альпийские озёра",country:"Швейцария",region:"Европа",type:"Природа",price:290000,duration:6,season:"Лето, Осень, Зима",style:"Активный",company:"Пара, Один, Семья",desc:"Панорамные поезда, горные тропы и кристально чистые озёра.",img:"https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=900&q=85"},
+      {id:6,title:"Северное сияние",country:"Исландия",region:"Европа",type:"Приключения",price:320000,duration:6,season:"Зима",style:"Активный",company:"Пара, Один",desc:"Водопады, ледниковые лагуны и охота за северным сиянием.",img:"https://images.unsplash.com/photo-1476610182048-b716b8518aae?auto=format&fit=crop&w=900&q=85"},
+      {id:7,title:"Бали: остров вдохновения",country:"Индонезия",region:"Азия",type:"Природа",price:230000,duration:10,season:"Весна, Лето, Осень",style:"Спокойный",company:"Пара, Один",desc:"Рисовые террасы, океан, водопады и виллы среди тропической зелени.",img:"https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85"},
+      {id:8,title:"Япония: от Токио до Киото",country:"Япония",region:"Азия",type:"Культура",price:340000,duration:9,season:"Весна, Осень",style:"Активный",company:"Пара, Один",desc:"Контраст мегаполисов, древние храмы, сады и гастрономические открытия.",img:"https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85"},
+      {id:9,title:"Таиланд: Андаманское море",country:"Таиланд",region:"Азия",type:"Море",price:175000,duration:9,season:"Зима, Весна",style:"Спокойный",company:"Пара, Семья",desc:"Тёплое море, островные экскурсии и отдых в тропическом саду.",img:"https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=900&q=85"},
+      {id:10,title:"Вьетнам: зелёный север",country:"Вьетнам",region:"Азия",type:"Приключения",price:195000,duration:10,season:"Весна, Осень",style:"Активный",company:"Пара, Один",desc:"Изумрудные рисовые долины, бухта Халонг и колоритные города.",img:"https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=85"},
+      {id:11,title:"Мальдивы: тишина океана",country:"Мальдивы",region:"Азия",type:"Море",price:390000,duration:7,season:"Зима, Весна",style:"Роскошный",company:"Пара",desc:"Вилла над водой, коралловые рифы и приватный отдых.",img:"https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=85"},
+      {id:12,title:"Марокко: города и пустыня",country:"Марокко",region:"Африка",type:"Культура",price:220000,duration:8,season:"Весна, Осень",style:"Активный",company:"Пара, Один",desc:"Медины, рынки специй, Атласские горы и ночь в пустыне.",img:"https://images.unsplash.com/photo-1539020140153-e479b8c22e70?auto=format&fit=crop&w=900&q=85"},
+      {id:13,title:"Сафари в Кении",country:"Кения",region:"Африка",type:"Приключения",price:370000,duration:7,season:"Лето, Осень",style:"Активный",company:"Пара, Семья",desc:"Национальные парки, рассветы в саванне и наблюдение за животными.",img:"https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=85"},
+      {id:14,title:"Занзибар: остров специй",country:"Танзания",region:"Африка",type:"Море",price:205000,duration:9,season:"Зима, Лето",style:"Спокойный",company:"Пара, Семья",desc:"Белоснежные пляжи, бирюзовая вода и прогулки по Стоун-Тауну.",img:"https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85"},
+      {id:15,title:"Каппадокия на рассвете",country:"Турция",region:"Ближний Восток",type:"Приключения",price:145000,duration:5,season:"Весна, Осень",style:"Активный",company:"Пара, Один",desc:"Полёты на воздушных шарах, долины и отели в скалах.",img:"https://images.unsplash.com/photo-1570939274717-7eda259b50ed?auto=format&fit=crop&w=900&q=85"},
+      {id:16,title:"Оман: горы и море",country:"Оман",region:"Ближний Восток",type:"Природа",price:255000,duration:8,season:"Зима, Весна",style:"Активный",company:"Пара, Семья",desc:"Каньоны, горные деревни, пустынные пейзажи и побережье.",img:"https://images.unsplash.com/photo-1512632578888-169bbbc64f33?auto=format&fit=crop&w=900&q=85"},
+      {id:17,title:"Нью-Йорк: энергия города",country:"США",region:"Америка",type:"Культура",price:360000,duration:7,season:"Весна, Лето, Осень",style:"Активный",company:"Пара, Один",desc:"Музеи, небоскрёбы, гастрономические кварталы и Бродвей.",img:"https://images.unsplash.com/photo-1496588152823-86ff7695e68f?auto=format&fit=crop&w=900&q=85"},
+      {id:18,title:"Патагония: край света",country:"Аргентина",region:"Америка",type:"Приключения",price:420000,duration:12,season:"Лето, Осень",style:"Активный",company:"Пара, Один",desc:"Ледники, горные массивы и маршруты среди дикой природы.",img:"https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85"},
+      {id:19,title:"Мексика: Юкатан",country:"Мексика",region:"Америка",type:"Культура",price:280000,duration:9,season:"Зима, Весна",style:"Комфорт",company:"Пара, Семья",desc:"Майянские города, сеноты, колониальная архитектура и Карибское море.",img:"https://images.unsplash.com/photo-1512813195386-6cf811ad3542?auto=format&fit=crop&w=900&q=85"},
+      {id:20,title:"Португалия: Атлантика",country:"Португалия",region:"Европа",type:"Гастрономия",price:190000,duration:8,season:"Весна, Лето, Осень",style:"Спокойный",company:"Пара, Один",desc:"Лиссабон, винные долины, океанские берега и местная кухня.",img:"https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=900&q=85"},
+      {id:21,title:"Норвежские фьорды",country:"Норвегия",region:"Европа",type:"Природа",price:310000,duration:7,season:"Лето",style:"Активный",company:"Пара, Семья",desc:"Величественные фьорды, водопады и уютные прибрежные деревни.",img:"https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85"},
+      {id:22,title:"Шри-Ланка: чайные холмы",country:"Шри-Ланка",region:"Азия",type:"Природа",price:180000,duration:10,season:"Зима, Весна",style:"Спокойный",company:"Пара, Семья",desc:"Чайные плантации, поезд через горы, сафари и океан.",img:"https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85"},
+      {id:23,title:"Дубай: город будущего",country:"ОАЭ",region:"Ближний Восток",type:"Культура",price:215000,duration:6,season:"Зима, Весна",style:"Роскошный",company:"Пара, Семья",desc:"Архитектура будущего, пустынное сафари и пляжные клубы.",img:"https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=85"},
+      {id:24,title:"Коста-Рика: тропики и вулканы",country:"Коста-Рика",region:"Америка",type:"Приключения",price:335000,duration:11,season:"Зима, Весна",style:"Активный",company:"Пара, Один, Семья",desc:"Тропические леса, вулканы, термальные источники и океан.",img:"https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=85"}
+    ];
+    const money = value => new Intl.NumberFormat("ru-RU").format(value) + " ₽";
+    const tourGrid = document.getElementById("tourGrid");
+    function renderTours(list){
+      document.getElementById("catalogCount").textContent = list.length + " предложений";
+      tourGrid.innerHTML = list.length ? list.map(t=>`
+        <article class="tour-card"><img src="${t.img}" alt="${t.title}" loading="lazy"><div class="tour-card-body"><span class="tour-tag">${t.country} · ${t.type}</span><h3>${t.title}</h3><p>${t.desc}</p><div class="tour-meta"><span>◷ ${t.duration} дней</span><span>⌖ ${t.region}</span></div><div class="tour-bottom"><span class="tour-price">от ${money(t.price)}</span><button class="btn" type="button" data-tour="${t.id}">Подробнее</button></div></div></article>`).join("") : '<div class="catalog-empty"><h3>Пока нет подходящих предложений</h3><p>Измените параметры фильтра или заполните анкету для индивидуального подбора.</p></div>';
+    }
+    function applyTourFilters(){
+      const region=document.getElementById("filterRegion").value,type=document.getElementById("filterType").value,budget=Number(document.getElementById("filterBudget").value)||Infinity,search=document.getElementById("filterSearch").value.trim().toLowerCase();
+      renderTours(tours.filter(t=>(!region||t.region===region)&&(!type||t.type===type)&&t.price<=budget&&(!search||(t.title+" "+t.country+" "+t.desc).toLowerCase().includes(search))));
+    }
+    ["filterRegion","filterType","filterBudget","filterSearch"].forEach(id=>document.getElementById(id).addEventListener(id==="filterSearch"?"input":"change",applyTourFilters));
+    renderTours(tours);
+    const detailModal=document.getElementById("tourDetailModal"),detailContent=document.getElementById("detailContent");
+    function showTour(id){const t=tours.find(x=>x.id===Number(id));if(!t)return;detailContent.innerHTML=`<img src="${t.img}" alt="${t.title}"><div class="detail-copy"><span class="tour-tag">${t.country} · ${t.region} · ${t.type}</span><h2>${t.title}</h2><p>${t.desc}</p><p><strong>Продолжительность:</strong> ${t.duration} дней<br><strong>Сезон:</strong> ${t.season}<br><strong>Формат:</strong> ${t.style}<br><strong>Стоимость:</strong> от ${money(t.price)} на человека</p><button class="btn" type="button" onclick="document.getElementById('travelQuestionnaire').scrollIntoView({behavior:'smooth'});document.getElementById('tourDetailModal').classList.remove('active')">Подобрать похожее ↗</button></div>`;detailModal.classList.add("active");}
+    tourGrid.addEventListener("click",e=>{const b=e.target.closest("[data-tour]");if(b)showTour(b.dataset.tour);});
+    document.getElementById("detailClose").addEventListener("click",()=>detailModal.classList.remove("active"));
+    detailModal.addEventListener("click",e=>{if(e.target===detailModal)detailModal.classList.remove("active");});
+    // 16 вопросов, 6 форматов ответов; условный вопрос появляется при поездке с детьми
+    const questions=[
+      {id:"destination",title:"Есть ли направление, которое вы давно хотите посетить?",type:"text",placeholder:"Страна, город или «открыт(а) к идеям»"},
+      {id:"region",title:"Какой регион мира вам интересен?",type:"radio",options:["Европа","Азия","Африка","Ближний Восток","Америка","Любой"]},
+      {id:"type",title:"Какой формат путешествия ближе?",type:"checkbox",options:["Море","Культура","Приключения","Природа","Гастрономия"],hint:"Можно выбрать несколько вариантов"},
+      {id:"season",title:"Когда планируете поездку?",type:"select",options:["Весна","Лето","Осень","Зима","Пока не важно"]},
+      {id:"date",title:"Есть ли точная дата начала поездки?",type:"date"},
+      {id:"duration",title:"Сколько дней вы готовы путешествовать?",type:"radio",options:["До 5 дней","6–8 дней","9–12 дней","Более 12 дней","Не принципиально"]},
+      {id:"budget",title:"Какой бюджет на одного человека?",type:"radio",options:["До 150 000 ₽","150 000–250 000 ₽","250 000–350 000 ₽","350 000 ₽ и выше"]},
+      {id:"company",title:"С кем вы отправитесь?",type:"radio",options:["Один / одна","Вдвоём","С семьёй","С друзьями"]},
+      {id:"children",title:"Будут ли в поездке дети?",type:"radio",options:["Да","Нет"]},
+      {id:"childAge",title:"Укажите возраст детей",type:"text",placeholder:"Например: 4 и 9 лет",conditional:true},
+      {id:"style",title:"Какой темп отдыха вам подходит?",type:"radio",options:["Спокойный","Комфортный баланс","Активный","Роскошный и неспешный"]},
+      {id:"hotel",title:"Какие условия проживания предпочитаете?",type:"select",options:["Бутик-отель","Отель 4–5★","Апартаменты / вилла","Эко-отель или необычное место","Не принципиально"]},
+      {id:"food",title:"Насколько важна гастрономия в поездке?",type:"radio",options:["Очень важна","Будет приятным дополнением","Не имеет значения"]},
+      {id:"activities",title:"Что обязательно хотелось бы включить?",type:"checkbox",options:["Экскурсии","Пляж и бассейн","Природные маршруты","Местная кухня","Спа и wellness","Шопинг"],hint:"Выберите всё, что откликается"},
+      {id:"flexibility",title:"Насколько вы гибки в датах и направлении?",type:"radio",options:["Есть точные даты и страна","Даты гибкие, направление выбрано","Готов(а) рассмотреть разные варианты"]},
+      {id:"wishes",title:"Что ещё важно учесть при подборе?",type:"textarea",placeholder:"Ваши пожелания, ограничения или детали"}
+    ];
+    const answers={},questionContainer=document.getElementById("questionContainer");
+    let questionIndex=0;
+    function visibleQuestions(){return questions.filter(q=>!q.conditional||answers.children==="Да");}
+    function questionValue(q){
+      if(q.type==="radio"||q.type==="checkbox")return q.options.map(o=>`<label class="answer-option"><input type="${q.type}" name="${q.id}" value="${o}" ${q.type==="radio"?"":" "}> ${o}</label>`).join("");
+      if(q.type==="select")return `<select name="${q.id}"><option value="">Выберите ответ</option>${q.options.map(o=>`<option>${o}</option>`).join("")}</select>`;
+      if(q.type==="date")return `<input type="date" name="${q.id}" min="${new Date().toISOString().slice(0,10)}">`;
+      if(q.type==="textarea")return `<textarea name="${q.id}" placeholder="${q.placeholder||""}"></textarea>`;
+      return `<input type="text" name="${q.id}" placeholder="${q.placeholder||""}">`;
+    }
+    function renderQuestion(){
+      const list=visibleQuestions();questionIndex=Math.min(questionIndex,list.length-1);const q=list[questionIndex];
+      questionContainer.innerHTML=`<div class="question-block"><h3>${questionIndex+1}. ${q.title}</h3>${q.hint?`<p class="hint">${q.hint}</p>`:""}<div class="answer-options" ${q.type==="radio"||q.type==="checkbox"?"":"style='display:block'"}>${questionValue(q)}</div></div>`;
+      const saved=answers[q.id];if(saved!==undefined){if(q.type==="radio"||q.type==="checkbox"){const vals=Array.isArray(saved)?saved:[saved];questionContainer.querySelectorAll("input").forEach(i=>i.checked=vals.includes(i.value));}else{const el=questionContainer.querySelector("[name]");if(el)el.value=saved;}}
+      document.getElementById("questionCounter").textContent=`Вопрос ${questionIndex+1} из ${list.length}`;
+      document.getElementById("questionProgress").style.width=((questionIndex+1)/list.length*100)+"%";
+      document.getElementById("prevQuestion").disabled=questionIndex===0;
+      document.getElementById("nextQuestion").textContent=questionIndex===list.length-1?"Подобрать туры ↗":"Далее ↗";
+    }
+    function saveCurrent(){
+      const q=visibleQuestions()[questionIndex];if(!q)return true;
+      if(q.type==="radio"){const checked=questionContainer.querySelector("input:checked");if(!checked){alert("Пожалуйста, выберите вариант ответа.");return false;}answers[q.id]=checked.value;}
+      else if(q.type==="checkbox"){answers[q.id]=[...questionContainer.querySelectorAll("input:checked")].map(x=>x.value);}
+      else{const el=questionContainer.querySelector("[name]");answers[q.id]=el?el.value.trim():"";}
+      if(q.id==="children"&&answers.children==="Нет")delete answers.childAge;
+      return true;
+    }
+    document.getElementById("prevQuestion").addEventListener("click",()=>{if(questionIndex>0){questionIndex--;renderQuestion();}});
+    document.getElementById("nextQuestion").addEventListener("click",()=>{
+      if(!saveCurrent())return;
+      if(questionIndex<visibleQuestions().length-1){questionIndex++;renderQuestion();}else showMatches();
+    });
+    function showMatches(){
+      const budgetMap={"До 150 000 ₽":150000,"150 000–250 000 ₽":250000,"250 000–350 000 ₽":350000,"350 000 ₽ и выше":Infinity};
+      const region=answers.region==="Любой"?"":answers.region;
+      const budget=budgetMap[answers.budget]||Infinity;
+      const wanted=answers.type||[];
+      const season=answers.season==="Пока не важно"?"":answers.season;
+      const results=tours.map(t=>{
+        let score=0;if(region&&t.region===region)score+=4;if(wanted.includes(t.type))score+=4;if(t.price<=budget)score+=3;if(season&&t.season.includes(season))score+=2;
+        if(answers.style==="Спокойный"&&t.style==="Спокойный")score+=2;
+        if(answers.style==="Активный"&&t.style==="Активный")score+=2;
+        if(answers.style==="Роскошный и неспешный"&&t.style==="Роскошный")score+=2;
+        if(answers.company==="Вдвоём"&&t.company.includes("Пара"))score+=1;
+        if(answers.company==="С семьёй"&&t.company.includes("Семья"))score+=1;
+        return {...t,score};
+      }).filter(t=>t.score>=3&&t.price<=budget).sort((a,b)=>b.score-a.score).slice(0,4);
+      const box=document.getElementById("matchResults");box.classList.add("visible");
+      box.innerHTML=results.length?`<h3>Мы нашли варианты для вас</h3><p>Рекомендации рассчитаны по вашим ответам. Чем выше совпадение интересов, тем выше предложение в списке.</p><div class="match-list">${results.map(t=>`<div class="match-item"><strong>${t.title}</strong><span>${t.country} · ${money(t.price)} · совпадение: ${t.score} балла</span><br><button class="btn btn-outline" style="margin-top:10px" type="button" data-match-tour="${t.id}">Подробнее</button></div>`).join("")}</div>`:`<h3>Подходящих готовых туров пока нет</h3><p>Это не значит, что путешествие невозможно. Оставьте демонстрационную заявку — менеджер сможет подготовить индивидуальный вариант по вашим пожеланиям.</p><div class="manager-request"><form id="managerDemoForm"><label for="managerName">Ваше имя</label><input id="managerName" required placeholder="Как к вам обращаться?"><label for="managerContact">Контакт для связи</label><input id="managerContact" required placeholder="Телефон или e-mail"><label for="managerNotes">Комментарий</label><textarea id="managerNotes" placeholder="Дополнительные пожелания"></textarea><button class="btn" style="margin-top:14px" type="submit">Сформировать заявку ↗</button><p id="managerDemoMessage" style="display:none;margin-top:12px;color:var(--green)">Демонстрационная заявка сформирована. Для реальной передачи менеджеру необходимо подключить сервер или CRM.</p></form></div>`;
+      box.scrollIntoView({behavior:"smooth",block:"start"});
+      box.querySelectorAll("[data-match-tour]").forEach(b=>b.addEventListener("click",()=>showTour(b.dataset.matchTour)));
+      const managerForm=document.getElementById("managerDemoForm");if(managerForm)managerForm.addEventListener("submit",e=>{e.preventDefault();document.getElementById("managerDemoMessage").style.display="block";});
+    }
+    renderQuestion();
+
   </script>
 </body>
 </html>
