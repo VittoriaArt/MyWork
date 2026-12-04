@@ -164,11 +164,11 @@
       <nav class="nav" id="mainNav">
         <a href="#travelQuestionnaire">Анкета</a><a href="#destinations">Направления</a><a href="#inspiration">Вдохновение</a><a href="#tourCatalog">Каталог</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
       </nav>
-      <a href="#travelQuestionnaire" class="header-contact">Подобрать путешествие ↗</a>
+      <a href="#managerRequestModal" class="header-contact js-open-request">Подобрать путешествие ↗</a>
     </div>
   </header>
   <main>
-    <section class="hero" id="home"><div class="container"><div class="hero-content"><div class="hero-kicker">Путешествия с индивидуальным подходом</div><h1>Мир ближе,<br>чем <em>кажется</em></h1><p class="hero-text">Мы создаём путешествия, которые отражают именно ваши желания. Не шаблонные туры, а маршруты с характером.</p><a href="#travelQuestionnaire" class="btn">Подобрать путешествие <span>↗</span></a></div></div><div class="container hero-note">Discover · Explore · Experience</div></section>
+    <section class="hero" id="home"><div class="container"><div class="hero-content"><div class="hero-kicker">Путешествия с индивидуальным подходом</div><h1>Мир ближе,<br>чем <em>кажется</em></h1><p class="hero-text">Мы создаём путешествия, которые отражают именно ваши желания. Не шаблонные туры, а маршруты с характером.</p><a href="#managerRequestModal" class="btn js-open-request">Подобрать путешествие <span>↗</span></a></div></div><div class="container hero-note">Discover · Explore · Experience</div></section>
     <section class="section questionnaire" id="travelQuestionnaire">
       <div class="container questionnaire-shell">
         <aside class="questionnaire-aside">
@@ -187,12 +187,12 @@
         </div>
       </div>
     </section>
-    <section class="section destinations" id="destinations"><div class="container"><div class="section-heading"><div class="section-label">02 / География путешествий</div><h2 class="section-title">Места, в которые хочется возвращаться</h2><p class="section-description">От европейских городов до тропических островов — выбирайте направление.</p></div><div class="destination-grid">
+    <section class="section destinations" id="destinations"><div class="container"><div class="section-heading"><div class="section-label">География путешествий</div><h2 class="section-title">Места, в которые хочется возвращаться</h2><p class="section-description">От европейских городов до тропических островов — выбирайте направление.</p></div><div class="destination-grid">
       <a href="#travelQuestionnaire" class="destination-card"><img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=85" alt="Греция"><div class="destination-info"><span>Море и солнце</span><h3>Греция</h3></div></a>
       <a href="#travelQuestionnaire" class="destination-card"><img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=85" alt="Италия"><div class="destination-info"><span>Культура и эстетика</span><h3>Италия</h3></div></a>
       <a href="#travelQuestionnaire" class="destination-card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Бали"><div class="destination-info"><span>Природа и гармония</span><h3>Бали</h3></div></a>
     </div></div></section>
-    <section class="section" id="inspiration"><div class="container"><div class="section-heading"><div class="section-label">05 / Вдохновение</div><h2 class="section-title">Ваша следующая история начинается здесь</h2></div><div class="inspiration-grid"><div class="inspiration-main"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=85" alt="Утро в горах"><div class="inspiration-caption"><h3>Открывайте мир по-своему</h3><p>Пусть каждый маршрут станет вашей личной историей.</p></div></div><div class="inspiration-side"><div class="section-label">Путешествия без шаблонов</div><h3>Не просто сменить место. Почувствовать что-то новое.</h3><p>Мы верим, что лучшие поездки складываются из деталей: правильного места, особенной атмосферы и впечатлений, которые остаются с вами надолго.</p><a href="#travelQuestionnaire" class="btn btn-outline">Подобрать путешествие ↗</a></div></div></div></section>
+    <section class="section" id="inspiration"><div class="container"><div class="section-heading"><div class="section-label">Вдохновение</div><h2 class="section-title">Ваша следующая история начинается здесь</h2></div><div class="inspiration-grid"><div class="inspiration-main"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=85" alt="Утро в горах"><div class="inspiration-caption"><h3>Открывайте мир по-своему</h3><p>Пусть каждый маршрут станет вашей личной историей.</p></div></div><div class="inspiration-side"><div class="section-label">Путешествия без шаблонов</div><h3>Не просто сменить место. Почувствовать что-то новое.</h3><p>Мы верим, что лучшие поездки складываются из деталей: правильного места, особенной атмосферы и впечатлений, которые остаются с вами надолго.</p><a href="#managerRequestModal" class="btn btn-outline js-open-request">Подобрать путешествие ↗</a></div></div></div></section>
 
     <section class="section catalog-section" id="tourCatalog">
       <div class="container">
@@ -208,13 +208,27 @@
       </div>
     </section>
     <div class="detail-modal" id="tourDetailModal" role="dialog" aria-modal="true" aria-label="Подробности тура"><div class="detail-panel"><button class="detail-close" id="detailClose" aria-label="Закрыть">&times;</button><div id="detailContent"></div></div></div>
+    <div class="form-modal" id="managerRequestModal" role="dialog" aria-modal="true" aria-labelledby="managerRequestTitle">
+      <div class="modal-content">
+        <button class="modal-close" type="button" aria-label="Закрыть" data-close-request>&times;</button>
+        <h2 id="managerRequestTitle">Оставить заявку</h2>
+        <p>Заполните короткую форму. После обработки заявки наши менеджеры свяжутся с вами.</p>
+        <form id="managerRequestForm">
+          <div class="form-group"><label for="requestFirstName">Имя</label><input id="requestFirstName" name="firstName" type="text" autocomplete="given-name" placeholder="Ваше имя" required></div>
+          <div class="form-group"><label for="requestLastName">Фамилия</label><input id="requestLastName" name="lastName" type="text" autocomplete="family-name" placeholder="Ваша фамилия" required></div>
+          <div class="form-group"><label for="requestPhone">Номер телефона</label><input id="requestPhone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></div>
+          <button class="btn" type="submit">Отправить заявку ↗</button>
+          <p class="form-message" id="managerRequestMessage" role="status">Спасибо! После обработки заявки наши менеджеры свяжутся с вами.</p>
+        </form>
+      </div>
+    </div>
 
     <section class="section reviews" id="reviews"><div class="container"><div class="section-heading"><div class="section-label">Отзывы</div><h2 class="section-title">Истории путешественников</h2></div><div class="reviews-grid">
       <article class="review-card"><div class="review-stars">★★★★★</div><blockquote>«Впервые не пришлось самостоятельно изучать сотни вариантов. Получили именно тот отдых, о котором мечтали».</blockquote><div class="review-author">Анна · Путешествие в Италию</div></article>
       <article class="review-card"><div class="review-stars">★★★★★</div><blockquote>«Очень понравилось, что учли все наши пожелания. Поездка получилась лёгкой, красивой и запоминающейся».</blockquote><div class="review-author">Мария и Алексей · Отдых у моря</div></article>
       <article class="review-card"><div class="review-stars">★★★★★</div><blockquote>«Подбор оказался гораздо удобнее, чем самостоятельный поиск. Теперь следующую поездку тоже планируем с WANDER».</blockquote><div class="review-author">Екатерина · Путешествие на Бали</div></article>
     </div></div></section>
-    <section class="final-cta" id="request"><div class="container"><div class="section-label">WANDER · Travel your way</div><h2>Ваша следующая история начинается здесь</h2><p>Выберите направление — остальное мы поможем продумать.</p><a class="btn" href="#travelQuestionnaire">Начать подбор путешествия ↗</a></div></section>
+    <section class="final-cta" id="request"><div class="container"><div class="section-label">WANDER · Travel your way</div><h2>Ваша следующая история начинается здесь</h2><p>Выберите направление — остальное мы поможем продумать.</p><a class="btn js-open-request" href="#managerRequestModal">Начать подбор путешествия ↗</a></div></section>
   </main>
   <footer class="footer" id="contacts"><div class="container"><div class="footer-grid">
     <div><a href="#home" class="logo">WANDER<span>TRAVEL YOUR WAY</span></a><p class="footer-about">Индивидуальный подбор путешествий. Мир ближе, когда путешествие создано для вас.</p></div>
@@ -227,6 +241,19 @@
     const mainNav=document.getElementById("mainNav");
     menuToggle.addEventListener("click",()=>{mainNav.classList.toggle("open");menuToggle.textContent=mainNav.classList.contains("open")?"×":"☰";});
     document.querySelectorAll(".nav a").forEach(link=>link.addEventListener("click",()=>{mainNav.classList.remove("open");menuToggle.textContent="☰";}));
+    const requestModal=document.getElementById("managerRequestModal");
+    document.querySelectorAll(".js-open-request").forEach(link=>link.addEventListener("click",event=>{
+      event.preventDefault();
+      requestModal.classList.add("active");
+      document.getElementById("requestFirstName").focus();
+    }));
+    requestModal.querySelectorAll("[data-close-request]").forEach(button=>button.addEventListener("click",()=>requestModal.classList.remove("active")));
+    requestModal.addEventListener("click",event=>{if(event.target===requestModal)requestModal.classList.remove("active");});
+    document.addEventListener("keydown",event=>{if(event.key==="Escape")requestModal.classList.remove("active");});
+    document.getElementById("managerRequestForm").addEventListener("submit",event=>{
+      event.preventDefault();
+      document.getElementById("managerRequestMessage").style.display="block";
+    });
     // Демонстрационный набор данных каталога: 24 тура
     Promise.all([fetch("./tours.json"), fetch("./questionnaire.json")])
       .then(async ([toursResponse, questionnaireResponse]) => {
