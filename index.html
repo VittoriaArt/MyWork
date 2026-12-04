@@ -263,7 +263,7 @@
     // 16 вопросов, 6 форматов ответов; условный вопрос появляется при поездке с детьми
     const answers={},questionContainer=document.getElementById("questionContainer");
     let questionIndex=0;
-    function visibleQuestions(){return questions.filter(q=>!q.conditional||answers.children==="Да");}
+    function visibleQuestions(){return questions.filter(q=>!q.showWhen||answers[q.showWhen.question]===q.showWhen.equals);}
     function questionValue(q){
       if(q.type==="radio"||q.type==="checkbox")return q.options.map(o=>`<label class="answer-option"><input type="${q.type}" name="${q.id}" value="${o}" ${q.type==="radio"?"":" "}> ${o}</label>`).join("");
       if(q.type==="select")return `<select name="${q.id}"><option value="">Выберите ответ</option>${q.options.map(o=>`<option>${o}</option>`).join("")}</select>`;
@@ -319,7 +319,9 @@
       .catch(error => {
         console.error("Ошибка загрузки tours.json:", error);
         const grid = document.getElementById("tourGrid");
-        if (grid) grid.innerHTML = '<div class="catalog-empty">Не удалось загрузить каталог туров. Проверьте, что сайт открыт через веб-сервер и файл tours.json находится рядом с index.html.</div>';
+        if (grid) grid.innerHTML = '<div class="catalog-empty">Не удалось загрузить данные проекта. Откройте сайт через веб-сервер и проверьте, что tours.json и questionnaire.json находятся рядом с index.html.</div>';
+        const questionContainer = document.getElementById("questionContainer");
+        if (questionContainer) questionContainer.innerHTML = '<p class="catalog-empty">Анкета пока недоступна: не удалось загрузить questionnaire.json.</p>';
       });
 
   </script>
