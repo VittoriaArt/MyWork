@@ -100,7 +100,6 @@
       "title": "Укажите возраст детей",
       "type": "text",
       "placeholder": "Например: 4 и 9 лет",
-      "conditional": true,
       "showWhen": {
         "question": "children",
         "equals": "Да"
