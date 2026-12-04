@@ -78,6 +78,16 @@
     .match-item strong{display:block;font:500 19px var(--serif);color:var(--green)}
     .match-item span{font-size:12px;color:var(--muted)}
     .detail-modal{display:none;position:fixed;z-index:120;inset:0;background:rgba(15,25,19,.76);padding:20px;align-items:center;justify-content:center}
+    .destination-info small{display:block;margin-top:12px;font-size:10px;letter-spacing:1.2px;text-transform:uppercase;opacity:.85;transition:transform .2s,opacity .2s}
+    .destination-card:hover .destination-info small{transform:translateX(4px);opacity:1}
+    .destination-detail-panel .detail-copy{padding:32px 36px 36px}
+    .destination-detail-panel .destination-tag{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--sage);font-weight:700}
+    .destination-detail-panel .destination-facts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:22px 0}
+    .destination-detail-panel .destination-facts h3{font:500 19px var(--serif);color:var(--green);margin-bottom:8px}
+    .destination-detail-panel .destination-facts ul{padding-left:18px;color:var(--muted);font-size:13px}
+    .destination-detail-panel .destination-facts li{margin:4px 0}
+    .destination-detail-panel .destination-cta{margin-top:8px}
+    @media(max-width:600px){.destination-detail-panel .detail-copy{padding:24px 20px}.destination-detail-panel .destination-facts{grid-template-columns:1fr;gap:12px}}
     .detail-modal.active{display:flex}
     .detail-panel{position:relative;background:var(--cream);width:min(720px,100%);max-height:90vh;overflow:auto;border-radius:10px}
     .detail-panel img{height:300px}
@@ -188,9 +198,9 @@
       </div>
     </section>
     <section class="section destinations" id="destinations"><div class="container"><div class="section-heading"><div class="section-label">География путешествий</div><h2 class="section-title">Места, в которые хочется возвращаться</h2><p class="section-description">От европейских городов до тропических островов — выбирайте направление.</p></div><div class="destination-grid">
-      <a href="#travelQuestionnaire" class="destination-card"><img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=85" alt="Греция"><div class="destination-info"><span>Море и солнце</span><h3>Греция</h3></div></a>
-      <a href="#travelQuestionnaire" class="destination-card"><img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=85" alt="Италия"><div class="destination-info"><span>Культура и эстетика</span><h3>Италия</h3></div></a>
-      <a href="#travelQuestionnaire" class="destination-card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Бали"><div class="destination-info"><span>Природа и гармония</span><h3>Бали</h3></div></a>
+      <a href="#destinationDetailModal" class="destination-card" data-destination="greece" aria-label="Подробнее о Греции"><img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=85" alt="Греция"><div class="destination-info"><span>Море и солнце</span><h3>Греция</h3><small>Открыть направление ↗</small></div></a>
+      <a href="#destinationDetailModal" class="destination-card" data-destination="italy" aria-label="Подробнее об Италии"><img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=85" alt="Италия"><div class="destination-info"><span>Культура и эстетика</span><h3>Италия</h3><small>Открыть направление ↗</small></div></a>
+      <a href="#destinationDetailModal" class="destination-card" data-destination="bali" aria-label="Подробнее о Бали"><img src="https://images.unsplash.com/photo-1500530851072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Бали"><div class="destination-info"><span>Природа и гармония</span><h3>Бали</h3><small>Открыть направление ↗</small></div></a>
     </div></div></section>
     <section class="section" id="inspiration"><div class="container"><div class="section-heading"><div class="section-label">Вдохновение</div><h2 class="section-title">Ваша следующая история начинается здесь</h2></div><div class="inspiration-grid"><div class="inspiration-main"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=85" alt="Утро в горах"><div class="inspiration-caption"><h3>Открывайте мир по-своему</h3><p>Пусть каждый маршрут станет вашей личной историей.</p></div></div><div class="inspiration-side"><div class="section-label">Путешествия без шаблонов</div><h3>Не просто сменить место. Почувствовать что-то новое.</h3><p>Мы верим, что лучшие поездки складываются из деталей: правильного места, особенной атмосферы и впечатлений, которые остаются с вами надолго.</p><a href="#managerRequestModal" class="btn btn-outline js-open-request">Подобрать путешествие ↗</a></div></div></div></section>
 
@@ -208,6 +218,12 @@
       </div>
     </section>
     <div class="detail-modal" id="tourDetailModal" role="dialog" aria-modal="true" aria-label="Подробности тура"><div class="detail-panel"><button class="detail-close" id="detailClose" aria-label="Закрыть">&times;</button><div id="detailContent"></div></div></div>
+    <div class="detail-modal destination-detail-modal" id="destinationDetailModal" role="dialog" aria-modal="true" aria-labelledby="destinationDetailTitle">
+      <div class="detail-panel destination-detail-panel">
+        <button class="detail-close" id="destinationDetailClose" type="button" aria-label="Закрыть">&times;</button>
+        <div id="destinationDetailContent"></div>
+      </div>
+    </div>
     <div class="form-modal" id="managerRequestModal" role="dialog" aria-modal="true" aria-labelledby="managerRequestTitle">
       <div class="modal-content">
         <button class="modal-close" type="button" aria-label="Закрыть" data-close-request>&times;</button>
@@ -254,6 +270,54 @@
       event.preventDefault();
       document.getElementById("managerRequestMessage").style.display="block";
     });
+    // Направления загружаются отдельно: ошибка файла не блокирует каталог и анкету.
+    const destinationModal=document.getElementById("destinationDetailModal");
+    const destinationContent=document.getElementById("destinationDetailContent");
+    const destinationCards=document.querySelector(".destination-grid");
+    const destinationDetailClose=document.getElementById("destinationDetailClose");
+    let destinations=[];
+    const escapeHTML=value=>String(value??"").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+    fetch("./destinations.json")
+      .then(response=>{if(!response.ok)throw new Error("Не удалось загрузить destinations.json");return response.json();})
+      .then(data=>{
+        if(!Array.isArray(data)||data.length<3)throw new Error("В destinations.json должны быть описаны направления");
+        destinations=data;
+      })
+      .catch(error=>{console.error("Ошибка загрузки направлений:",error);});
+    function closeDestinationModal(){destinationModal.classList.remove("active");}
+    function showDestination(id){
+      const item=destinations.find(destination=>destination.id===id);
+      if(!item){
+        destinationContent.innerHTML='<div class="detail-copy"><h2>Информация временно недоступна</h2><p>Попробуйте открыть направление чуть позже.</p></div>';
+      }else{
+        destinationContent.innerHTML=`<img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.title)}"><div class="detail-copy">
+          <span class="destination-tag">${escapeHTML(item.tagline)}</span>
+          <h2 id="destinationDetailTitle">${escapeHTML(item.title)}</h2>
+          <p>${escapeHTML(item.description)}</p>
+          <div class="destination-facts">
+            <div><h3>Что посмотреть</h3><ul>${item.regions.map(region=>`<li>${escapeHTML(region)}</li>`).join("")}</ul></div>
+            <div><h3>Подойдёт для</h3><ul>${item.travelTypes.map(type=>`<li>${escapeHTML(type)}</li>`).join("")}</ul></div>
+          </div>
+          <button class="btn destination-cta" type="button" id="destinationRequestButton">Обсудить путешествие ↗</button>
+        </div>`;
+        document.getElementById("destinationRequestButton").addEventListener("click",()=>{
+          closeDestinationModal();
+          requestModal.classList.add("active");
+          document.getElementById("requestFirstName").focus();
+        });
+      }
+      destinationModal.classList.add("active");
+    }
+    destinationCards.addEventListener("click",event=>{
+      const card=event.target.closest("[data-destination]");
+      if(!card)return;
+      event.preventDefault();
+      showDestination(card.dataset.destination);
+    });
+    destinationDetailClose.addEventListener("click",closeDestinationModal);
+    destinationModal.addEventListener("click",event=>{if(event.target===destinationModal)closeDestinationModal();});
+    document.addEventListener("keydown",event=>{if(event.key==="Escape"){closeDestinationModal();document.getElementById("tourDetailModal").classList.remove("active");}});
+    
     // Демонстрационный набор данных каталога: 24 тура
     Promise.all([fetch("./tours.json"), fetch("./questionnaire.json")])
       .then(async ([toursResponse, questionnaireResponse]) => {
