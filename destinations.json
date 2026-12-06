@@ -14,7 +14,7 @@
       "История и культура",
       "Гастрономические открытия"
     ],
-    "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1400&q=90"
+    "image": "./assets/images/greece.webp.jpg"
   },
   {
     "id": "italy",
@@ -31,7 +31,7 @@
       "Гастрономия",
       "Романтические поездки"
     ],
-    "image": "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1400&q=90"
+    "image": "./assets/images/italy.webp.jpg"
   },
   {
     "id": "bali",
@@ -48,6 +48,6 @@
       "Сёрфинг и активный отдых",
       "Уединённые виллы"
     ],
-    "image": "https://images.unsplash.com/photo-1500530851072-f978cf4d019e?auto=format&fit=crop&w=1400&q=90"
+    "image": "./assets/images/bali.webp.jpg"
   }
 ]
