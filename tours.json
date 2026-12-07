@@ -11,7 +11,7 @@
     "style": "Комфорт",
     "company": "Пара, Один",
     "desc": "Виноградники, семейные траттории, средневековые города и неспешные прогулки.",
-    "img": "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/tuscany.jpg"
   },
   {
     "id": 2,
@@ -25,7 +25,7 @@
     "style": "Комфорт",
     "company": "Пара, Семья",
     "desc": "Пастельные города на скалах, морские прогулки и пляжи юга Италии.",
-    "img": "https://images.unsplash.com/photo-1533587851505-d119e13fa0d7?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/amalfi-coast.jpg"
   },
   {
     "id": 3,
@@ -39,7 +39,7 @@
     "style": "Комфорт",
     "company": "Пара, Один",
     "desc": "Архитектура Парижа, французская кухня и романтика старинных замков.",
-    "img": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/paris-loire.jpg"
   },
   {
     "id": 4,
@@ -53,7 +53,7 @@
     "style": "Спокойный",
     "company": "Пара, Семья",
     "desc": "Белые домики, лазурные бухты и вечера у моря.",
-    "img": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/greek-islands.jpg"
   },
   {
     "id": 5,
@@ -67,7 +67,7 @@
     "style": "Активный",
     "company": "Пара, Один, Семья",
     "desc": "Панорамные поезда, горные тропы и кристально чистые озёра.",
-    "img": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/alpine-lakes.jpg"
   },
   {
     "id": 6,
@@ -81,7 +81,7 @@
     "style": "Активный",
     "company": "Пара, Один",
     "desc": "Водопады, ледниковые лагуны и охота за северным сиянием.",
-    "img": "https://images.unsplash.com/photo-1476610182048-b716b8518aae?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/northern-lights.jpg"
   },
   {
     "id": 7,
@@ -95,7 +95,7 @@
     "style": "Спокойный",
     "company": "Пара, Один",
     "desc": "Рисовые террасы, океан, водопады и виллы среди тропической зелени.",
-    "img": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/bali.jpg"
   },
   {
     "id": 8,
@@ -109,7 +109,7 @@
     "style": "Активный",
     "company": "Пара, Один",
     "desc": "Контраст мегаполисов, древние храмы, сады и гастрономические открытия.",
-    "img": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/japan.jpg"
   },
   {
     "id": 9,
@@ -123,7 +123,7 @@
     "style": "Спокойный",
     "company": "Пара, Семья",
     "desc": "Тёплое море, островные экскурсии и отдых в тропическом саду.",
-    "img": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/thailand.jpg"
   },
   {
     "id": 10,
@@ -137,7 +137,7 @@
     "style": "Активный",
     "company": "Пара, Один",
     "desc": "Изумрудные рисовые долины, бухта Халонг и колоритные города.",
-    "img": "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/vietnam.jpg"
   },
   {
     "id": 11,
@@ -151,7 +151,7 @@
     "style": "Роскошный",
     "company": "Пара",
     "desc": "Вилла над водой, коралловые рифы и приватный отдых.",
-    "img": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/maldives.jpg"
   },
   {
     "id": 12,
@@ -165,7 +165,7 @@
     "style": "Активный",
     "company": "Пара, Один",
     "desc": "Медины, рынки специй, Атласские горы и ночь в пустыне.",
-    "img": "https://images.unsplash.com/photo-1539020140153-e479b8c22e70?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/morocco.jpg"
   },
   {
     "id": 13,
@@ -179,7 +179,7 @@
     "style": "Активный",
     "company": "Пара, Семья",
     "desc": "Национальные парки, рассветы в саванне и наблюдение за животными.",
-    "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/kenya-safari.jpg"
   },
   {
     "id": 14,
@@ -193,7 +193,7 @@
     "style": "Спокойный",
     "company": "Пара, Семья",
     "desc": "Белоснежные пляжи, бирюзовая вода и прогулки по Стоун-Тауну.",
-    "img": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/zanzibar.jpg"
   },
   {
     "id": 15,
@@ -207,7 +207,7 @@
     "style": "Активный",
     "company": "Пара, Один",
     "desc": "Полёты на воздушных шарах, долины и отели в скалах.",
-    "img": "https://images.unsplash.com/photo-1570939274717-7eda259b50ed?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/cappadocia.jpg"
   },
   {
     "id": 16,
@@ -221,7 +221,7 @@
     "style": "Активный",
     "company": "Пара, Семья",
     "desc": "Каньоны, горные деревни, пустынные пейзажи и побережье.",
-    "img": "https://images.unsplash.com/photo-1512632578888-169bbbc64f33?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/oman.jpg"
   },
   {
     "id": 17,
@@ -235,7 +235,7 @@
     "style": "Активный",
     "company": "Пара, Один",
     "desc": "Музеи, небоскрёбы, гастрономические кварталы и Бродвей.",
-    "img": "https://images.unsplash.com/photo-1496588152823-86ff7695e68f?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/new-york.jpg"
   },
   {
     "id": 18,
@@ -249,7 +249,7 @@
     "style": "Активный",
     "company": "Пара, Один",
     "desc": "Ледники, горные массивы и маршруты среди дикой природы.",
-    "img": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/patagonia.jpg"
   },
   {
     "id": 19,
@@ -263,7 +263,7 @@
     "style": "Комфорт",
     "company": "Пара, Семья",
     "desc": "Майянские города, сеноты, колониальная архитектура и Карибское море.",
-    "img": "https://images.unsplash.com/photo-1512813195386-6cf811ad3542?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/yucatan.jpg"
   },
   {
     "id": 20,
@@ -277,7 +277,7 @@
     "style": "Спокойный",
     "company": "Пара, Один",
     "desc": "Лиссабон, винные долины, океанские берега и местная кухня.",
-    "img": "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/portugal.jpg"
   },
   {
     "id": 21,
@@ -291,7 +291,7 @@
     "style": "Активный",
     "company": "Пара, Семья",
     "desc": "Величественные фьорды, водопады и уютные прибрежные деревни.",
-    "img": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/norwegian-fjords.jpg"
   },
   {
     "id": 22,
@@ -305,7 +305,7 @@
     "style": "Спокойный",
     "company": "Пара, Семья",
     "desc": "Чайные плантации, поезд через горы, сафари и океан.",
-    "img": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/sri-lanka.jpg"
   },
   {
     "id": 23,
@@ -319,7 +319,7 @@
     "style": "Роскошный",
     "company": "Пара, Семья",
     "desc": "Архитектура будущего, пустынное сафари и пляжные клубы.",
-    "img": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/dubai.jpg"
   },
   {
     "id": 24,
@@ -333,6 +333,6 @@
     "style": "Активный",
     "company": "Пара, Один, Семья",
     "desc": "Тропические леса, вулканы, термальные источники и океан.",
-    "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=85"
+    "img": "./assets/images/catalog/costa-rica.jpg"
   }
 ]
