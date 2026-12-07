@@ -36,7 +36,7 @@
     .tour-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
     .tour-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
     .tour-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-    .tour-card img{height:220px}
+    .tour-card img{width:100%;aspect-ratio:16/9;height:auto;object-fit:cover}
     .tour-card-body{padding:21px;display:flex;flex-direction:column;flex:1}
     .tour-tag{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--sage);font-weight:700}
     .tour-card h3{font:500 24px var(--serif);color:var(--green);margin:7px 0}
