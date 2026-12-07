@@ -1,3 +1,4 @@
+# Download the existing 24 catalog selections into the repository.
 name: Localize catalog photos
 
 on:
