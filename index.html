@@ -24,6 +24,12 @@
     .final-cta{padding:105px 0;text-align:center;color:white;background:linear-gradient(rgba(31,47,37,.72),rgba(31,47,37,.72)),url("./assets/images/home-hero.jpg.jpg") center/cover}.final-cta .section-label{color:#D5A34F}.final-cta h2{font-family:var(--serif);font-size:clamp(38px,5vw,58px);line-height:1.15;font-weight:400;max-width:760px;margin:0 auto 20px}.final-cta p{color:rgba(255,255,255,.8);margin:0 auto 30px;max-width:500px;font-size:14px}.final-cta .btn{background:var(--cream);border-color:var(--cream);color:var(--green)}
     .footer{background:#344C35;color:white;padding:65px 0 25px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:45px;padding-bottom:45px}.footer .logo{display:inline-block;margin-bottom:20px}.footer-about{color:rgba(255,255,255,.6);font-size:13px;max-width:260px}.footer h4{font-family:var(--serif);font-size:19px;font-weight:500;margin-bottom:18px}.footer-links{display:flex;flex-direction:column;gap:11px}.footer-links a,.footer-links span{color:rgba(255,255,255,.65);font-size:12px}.footer-links a:hover{color:white}.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:22px;display:flex;justify-content:space-between;gap:20px;color:rgba(255,255,255,.5);font-size:11px}
     .form-modal{display:none;position:fixed;z-index:100;inset:0;background:rgba(15,25,19,.72);padding:20px;align-items:center;justify-content:center}.form-modal.active{display:flex}.modal-content{background:var(--cream);width:min(520px,100%);padding:42px;border-radius:8px;position:relative;max-height:90vh;overflow-y:auto}.modal-close{position:absolute;top:15px;right:18px;border:0;background:none;font-size:27px;cursor:pointer;color:var(--green)}.modal-content h2{font-family:var(--serif);font-size:32px;color:var(--green);margin-bottom:10px}.modal-content>p{color:var(--muted);font-size:13px;margin-bottom:25px}.form-group{margin-bottom:16px}.form-group label{display:block;font-size:11px;margin-bottom:7px;color:var(--green);font-weight:600}.form-group input,.form-group select,.form-group textarea{width:100%;padding:13px 14px;border:1px solid var(--line);background:white;outline:none;border-radius:3px;font-size:13px}.form-group textarea{min-height:85px;resize:vertical}.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--sage)}.modal-content .btn{width:100%}.form-message{margin-top:15px;font-size:13px;color:var(--green);display:none}
+    .request-choice-list{display:grid;gap:8px}
+    .request-choice{display:flex!important;align-items:flex-start;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:4px;background:#fff;font-size:12px!important;font-weight:400!important;line-height:1.45;cursor:pointer}
+    .request-choice:has(input:checked){border-color:var(--sage);background:#E8EDDF;color:var(--green)}
+    .request-choice input{flex:0 0 auto;margin-top:3px;accent-color:var(--green)}
+    .request-branch[hidden]{display:none!important}
+    #managerRequestForm .form-group textarea{min-height:88px}
     @media(max-width:900px){.nav{gap:16px}.header-contact{display:none}.intro-grid{gap:40px}.mood-grid{grid-template-columns:repeat(2,1fr)}.steps-grid{grid-template-columns:repeat(2,1fr);row-gap:40px}.footer-grid{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:650px){.container{width:min(100% - 32px,1180px)}.section{padding:70px 0}.header-inner{min-height:72px}.logo{font-size:26px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:72px;left:0;right:0;padding:25px 24px;background:var(--dark);flex-direction:column;align-items:flex-start;gap:20px}.nav.open{display:flex}.hero{min-height:700px;height:90vh}.hero h1{font-size:49px}.hero-text{font-size:14px}.hero-note{display:none}.intro-grid,.inspiration-grid{grid-template-columns:1fr}.intro-image{height:390px;order:-1}.destination-grid,.reviews-grid,.articles-grid,.benefits-grid{grid-template-columns:1fr}.destination-card{height:350px}.mood-grid{grid-template-columns:1fr 1fr;gap:10px}.mood-card{padding:20px 16px}.mood-card h3{font-size:19px}.steps-grid{grid-template-columns:1fr}.inspiration-main{min-height:360px}.inspiration-side{padding:28px}.footer-grid{grid-template-columns:1fr 1fr;gap:30px 20px}.footer-bottom{flex-direction:column}.modal-content{padding:32px 22px}}
     @media(max-width:380px){.mood-grid,.footer-grid{grid-template-columns:1fr}}
@@ -284,14 +290,51 @@
     <div class="form-modal" id="managerRequestModal" role="dialog" aria-modal="true" aria-labelledby="managerRequestTitle">
       <div class="modal-content">
         <button class="modal-close" type="button" aria-label="Закрыть" data-close-request>&times;</button>
-        <h2 id="managerRequestTitle">Оставить заявку</h2>
-        <p>Заполните короткую форму. После обработки заявки наши менеджеры свяжутся с вами.</p>
+        <h2 id="managerRequestTitle">Давайте знакомиться!</h2>
+        <p>Несколько коротких вопросов — и наш менеджер сможет подготовиться к общению с вами.</p>
         <form id="managerRequestForm">
-          <div class="form-group"><label for="requestFirstName">Имя</label><input id="requestFirstName" name="firstName" type="text" autocomplete="given-name" placeholder="Ваше имя" required></div>
-          <div class="form-group"><label for="requestLastName">Фамилия</label><input id="requestLastName" name="lastName" type="text" autocomplete="family-name" placeholder="Ваша фамилия" required></div>
-          <div class="form-group"><label for="requestPhone">Номер телефона</label><input id="requestPhone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></div>
+          <div class="form-group">
+            <label for="requestFirstName">Ваше имя *</label>
+            <input id="requestFirstName" name="firstName" type="text" autocomplete="given-name" placeholder="Как к вам обращаться?" required>
+          </div>
+          <div class="form-group">
+            <label for="requestPhone">Номер телефона *</label>
+            <input id="requestPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+          </div>
+
+          <div class="form-group">
+            <label>На каком этапе планирования вы сейчас?</label>
+            <div class="request-choice-list">
+              <label class="request-choice"><input type="radio" name="planningStage" value="Пока присматриваюсь и изучаю возможности" required> Пока присматриваюсь и изучаю возможности</label>
+              <label class="request-choice"><input type="radio" name="planningStage" value="Уже выбираю между несколькими вариантами"> Уже выбираю между несколькими вариантами</label>
+              <label class="request-choice"><input type="radio" name="planningStage" value="Примерно знаю, куда хочу поехать"> Примерно знаю, куда хочу поехать</label>
+              <label class="request-choice"><input type="radio" name="planningStage" value="Хочу обсудить конкретное путешествие"> Хочу обсудить конкретное путешествие</label>
+            </div>
+          </div>
+
+          <div class="form-group request-branch" id="requestBranch" hidden>
+            <label for="requestDestination">Какое направление или путешествие вы рассматриваете?</label>
+            <input id="requestDestination" name="destinationIdea" type="text" placeholder="Например, Италия или тур по Европе">
+          </div>
+
+          <div class="form-group">
+            <label>С чем вам хотелось бы помочь?</label>
+            <div class="request-choice-list">
+              <label class="request-choice"><input type="checkbox" name="helpNeeded" value="Подобрать интересное направление"> Подобрать интересное направление</label>
+              <label class="request-choice"><input type="checkbox" name="helpNeeded" value="Найти подходящий тур"> Найти подходящий тур</label>
+              <label class="request-choice"><input type="checkbox" name="helpNeeded" value="Разобраться со стоимостью поездки"> Разобраться со стоимостью поездки</label>
+              <label class="request-choice"><input type="checkbox" name="helpNeeded" value="Обсудить условия и детали путешествия"> Обсудить условия и детали путешествия</label>
+              <label class="request-choice"><input type="checkbox" name="helpNeeded" value="Получить консультацию специалиста"> Получить консультацию специалиста</label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="requestNotes">Есть ли что-то, что нам стоит учесть заранее?</label>
+            <textarea id="requestNotes" name="notes" placeholder="Например: планирую поездку с ребёнком или хочу путешествие осенью"></textarea>
+          </div>
+
           <button class="btn" type="submit">Отправить заявку ↗</button>
-          <p class="form-message" id="managerRequestMessage" role="status">Спасибо! После обработки заявки наши менеджеры свяжутся с вами.</p>
+          <p class="form-message" id="managerRequestMessage" role="status">Спасибо! Форма заполнена. Сейчас заявка работает в демонстрационном режиме — для реальной передачи данных менеджеру нужно подключить почту или CRM.</p>
         </form>
       </div>
     </div>
@@ -345,7 +388,18 @@
     requestModal.querySelectorAll("[data-close-request]").forEach(button=>button.addEventListener("click",()=>requestModal.classList.remove("active")));
     requestModal.addEventListener("click",event=>{if(event.target===requestModal)requestModal.classList.remove("active");});
     document.addEventListener("keydown",event=>{if(event.key==="Escape")requestModal.classList.remove("active");});
-    document.getElementById("managerRequestForm").addEventListener("submit",event=>{
+    const managerRequestForm=document.getElementById("managerRequestForm");
+    const requestBranch=document.getElementById("requestBranch");
+    managerRequestForm.querySelectorAll('input[name="planningStage"]').forEach(input=>input.addEventListener("change",()=>{
+      const showBranch=input.checked&&input.value==="Хочу обсудить конкретное путешествие";
+      if(showBranch){
+        requestBranch.hidden=false;
+      }else if(input.checked){
+        requestBranch.hidden=true;
+        document.getElementById("requestDestination").value="";
+      }
+    }));
+    managerRequestForm.addEventListener("submit",event=>{
       event.preventDefault();
       document.getElementById("managerRequestMessage").style.display="block";
     });
