@@ -227,6 +227,74 @@
     .step-number{color:var(--sun)}
     .hero h1 em{color:#E9D0B8}
 
+    /* Compact, readable manager request form */
+    #managerRequestModal .modal-content{
+      width:min(590px,100%);
+      padding:34px 38px;
+      max-height:88vh;
+      border-radius:10px;
+    }
+    #managerRequestModal .modal-content h2{
+      font-size:30px;
+      line-height:1.2;
+      margin:0 34px 8px 0;
+    }
+    #managerRequestModal .modal-content>p{
+      margin-bottom:20px;
+      line-height:1.5;
+    }
+    #managerRequestForm .form-group{margin-bottom:14px}
+    #managerRequestForm .form-group>label{
+      margin-bottom:6px;
+      font-size:12px;
+      line-height:1.4;
+    }
+    #managerRequestForm .form-group>input,
+    #managerRequestForm .form-group>textarea{
+      display:block;
+      width:100%;
+      padding:11px 13px;
+      font-size:13px;
+    }
+    #managerRequestForm .request-choice-list{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:7px;
+    }
+    #managerRequestForm .request-choice{
+      display:flex!important;
+      align-items:flex-start;
+      min-width:0;
+      gap:8px;
+      margin:0;
+      padding:9px 10px;
+      font-size:11px!important;
+      line-height:1.35;
+    }
+    #managerRequestForm .request-choice input[type="radio"],
+    #managerRequestForm .request-choice input[type="checkbox"]{
+      display:inline-block;
+      flex:0 0 15px;
+      width:15px!important;
+      height:15px;
+      min-width:15px;
+      margin:1px 0 0;
+      padding:0;
+      accent-color:var(--green);
+    }
+    #managerRequestForm .request-branch{
+      padding:12px 14px;
+      background:#EDE5D7;
+      border-radius:6px;
+    }
+    #managerRequestForm .form-group textarea{min-height:72px}
+    #managerRequestForm>.btn{margin-top:2px}
+    @media(max-width:600px){
+      #managerRequestModal{padding:12px}
+      #managerRequestModal .modal-content{padding:30px 20px 24px;max-height:92vh}
+      #managerRequestForm .request-choice-list{grid-template-columns:1fr}
+    }
+
   </style>
 </head>
 <body>
